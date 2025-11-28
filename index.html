@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airflow Running Shoes - Product Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="product-card">
+            <div class="product-image-section">
+                <div class="main-image-container">
+                    <img id="mainImage" src="images/red.png" alt="Airflow Running Shoes">
+                </div>
+                <div class="thumbnail-container">
+                    <img class="thumbnail active" src="images/red.png" alt="View 1" data-index="0">
+                    <img class="thumbnail" src="images/blue.png" alt="View 2" data-index="1">
+                    <img class="thumbnail" src="images/black.png" alt="View 3" data-index="2">
+                </div>
+            </div>
+            <div class="product-details-section">
+                <h1 class="product-name"></h1>
+
+                <div class="product-description">
+                    <span class="description-item">Lightweight.</span>
+                    <span class="description-item">Breathable.</span>
+                    <span class="description-item">Everyday Training</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="price-label">Price:</span>
+                    <span class="price" id=",">$79.99</span>
+                </div>
+
+                <div class="color-section">
+                    <h3 class="section-title">Color</h3>
+                    <div class="color-options">
+                        <button class="color-swatch active" data-color="red" style="background-color: #E74C3C;"
+                            aria-label="Red"></button>
+                        <button class="color-swatch" data-color="blue" style="background-color: #3498DB;"
+                            aria-label="Blue"></button>
+                        <button class="color-swatch" data-color="black" style="background-color: #2C3E50;"
+                            aria-label="Black"></button>
+                    </div>
+                </div>
+
+                <div class="size-section">
+                    <h3 class="section-title">Size</h3>
+                    <div class="size-options">
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                    </div>
+                </div>
+
+                <div class="quantity-section">
+                    <h3 class="section-title">Quantity</h3>
+                    <div class="quantity-controls">
+                        <button class="quantity-btn" id="decreaseBtn">−</button>
+                        <span class="quantity-display" id="quantityDisplay">1</span>
+                        <button class="quantity-btn" id="increaseBtn">+</button>
+                    </div>
+                </div>
+
+                <div class="total-section">
+                    <span class="total-label">Total:</span>
+                    <span class="total-price" id="totalPrice">$79.99</span>
+                </div>
+
+                <button class="add-to-cart-btn" id="addToCartBtn" disabled>
+                    <span>Add to Cart</span>
+                </button>
+
+                <div class="cart-notification" id="cartNotification">
+                    <span>✓ Added to cart!</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-popup-overlay" id="cartPopupOverlay">
+            <div class="cart-popup">
+                <div class="cart-popup-header">
+                    <h3>Item Added to Cart!</h3>
+                    <button class="cart-popup-close" id="cartPopupClose">&times;</button>
+                </div>
+                <div class="cart-popup-content" id="cartPopupContent">
+                </div>
+                <div class="cart-popup-actions">
+                    <button class="continue-shopping-btn" id="continueShoppingBtn">Continue Shopping</button>
+                    <button class="view-cart-btn">View Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
